@@ -1,0 +1,90 @@
+---
+import Button from "@/components/ui/astro/Button.astro";
+import Card from "../ui/astro/Card.astro";
+---
+
+<section class="relative flex min-h-[calc(100vh-4rem)] items-center justify-center px-5 py-20 sm:px-8 lg:py-24">
+  <!-- Decorative side lines -->
+  <div class="pointer-events-none absolute inset-0 mx-auto hidden max-w-7xl sm:block">
+    <!-- Left line -->
+    <div class="absolute inset-y-0 left-0 w-px bg-linear-to-b from-transparent via-border to-transparent"></div>
+
+    <!-- Right line -->
+    <div class="absolute inset-y-0 right-0 w-px bg-linear-to-b from-transparent via-border to-transparent"></div>
+  </div>
+
+  <div class="container-layout mx-auto flex w-full max-w-6xl flex-col items-center gap-12 sm:gap-14 lg:gap-16">
+    <!-- Hero content -->
+    <div class="flex w-full max-w-4xl flex-col items-center text-center">
+      <h1 class="text-4xl tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+        Construimos experiencias digitales
+        <span class="text-muted-foreground">que inspiran.</span>
+      </h1>
+
+      <p class="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:mt-8 sm:text-lg">
+        Transformamos ideas en soluciones digitales modernas, funcionales y
+        diseñadas para impulsar tu crecimiento.
+      </p>
+
+      <div class="mt-8 sm:mt-10">
+        <Button href="/contact" variant="default" size="lg">
+          Empezar un proyecto
+        </Button>
+      </div>
+    </div>
+
+    <!-- Statistics -->
+    <div class="grid w-full max-w-xl grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
+      <Card class="flex items-start justify-between p-4 transition-colors">
+        <div class="flex flex-col gap-1.5">
+          <span class="text-xl font-semibold tracking-tight text-foreground">
+            5
+          </span>
+          <span class="text-sm text-muted-foreground">Projects</span>
+        </div>
+
+        <div class="flex size-9 items-center justify-center text-muted-foreground opacity-60">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="size-5"
+          >
+            <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+            <path d="m3.3 7 8.7 5 8.7-5" />
+            <path d="M12 22V12" />
+          </svg>
+        </div>
+      </Card>
+
+      <Card class="flex items-start justify-between p-4 transition-colors">
+        <div class="flex flex-col gap-1.5">
+          <span class="text-xl font-semibold tracking-tight text-foreground">
+            15,200
+          </span>
+          <span class="text-sm text-muted-foreground">Views</span>
+        </div>
+
+        <div class="flex size-9 items-center justify-center text-muted-foreground opacity-60">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="size-5"
+          >
+            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+        </div>
+      </Card>
+    </div>
+  </div>
+</section>

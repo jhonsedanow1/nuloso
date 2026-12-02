@@ -1,0 +1,123 @@
+---
+const themes = [
+  { value: 'light', label: 'Light', icon: 'sun' },
+  { value: 'dark', label: 'Dark', icon: 'moon' },
+  { value: 'system', label: 'System', icon: 'monitor' },
+];
+---
+
+<div class="theme-toggle">
+  {themes.map((theme) => (
+    <button
+      type="button"
+      class="theme-option"
+      data-theme={theme.value}
+      aria-label={`Cambiar a tema ${theme.label}`}
+      title={theme.label}
+    >
+      {theme.icon === 'sun' && (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+        </svg>
+      )}
+
+      {theme.icon === 'moon' && (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />
+        </svg>
+      )}
+
+      {theme.icon === 'monitor' && (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="3" y="4" width="18" height="13" rx="2" />
+          <path d="M8 21h8m-4-4v4" />
+        </svg>
+      )}
+    </button>
+  ))}
+</div>
+
+<style>
+  .theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 3px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--color-bg-subtle);
+  }
+
+  .theme-option {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 30px;
+    padding: 0;
+    color: var(--muted-foreground);
+    background: transparent;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 150ms, color 150ms;
+  }
+
+  .theme-option svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .theme-option:hover {
+    color: var(--foreground);
+  }
+
+  .theme-option.active {
+    color: var(--foreground);
+    background: var(--color-bg);
+    box-shadow: 0 1px 2px rgb(0 0 0 / 10%);
+  }
+</style>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>('.theme-option');
+
+  function applyTheme(theme: string) {
+    const root = document.documentElement;
+
+    const resolvedTheme =
+      theme === 'system'
+        ? (window.matchMedia('(prefers-color-scheme: dark)').matches
+            ? 'dark'
+            : 'light')
+        : theme;
+
+    root.classList.toggle('dark', resolvedTheme === 'dark');
+
+    localStorage.setItem('theme', theme);
+
+    buttons.forEach((button) => {
+      const active = button.dataset.theme === theme;
+
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+  }
+
+  const savedTheme = localStorage.getItem('theme') || 'system';
+
+  applyTheme(savedTheme);
+
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      applyTheme(button.dataset.theme!);
+    });
+  });
+
+  window.matchMedia('(prefers-color-scheme: dark)')
+    .addEventListener('change', () => {
+      if (localStorage.getItem('theme') === 'system') {
+        applyTheme('system');
+      }
+    });
+</script>

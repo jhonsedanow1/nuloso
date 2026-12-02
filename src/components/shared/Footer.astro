@@ -1,0 +1,100 @@
+---
+import { FOOTER_NAV_LINKS, SOCIAL_LINKS, SITE_CONFIG } from "@/data/navigation";
+import ThemeToggle from "./ThemeToggle.astro";
+---
+
+<footer class="border-t border-border bg-background">
+  <div class="container-layout">
+    <!-- Main Footer -->
+    <div class="grid grid-cols-1 gap-12 py-16 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
+      <!-- Brand -->
+      <div class="lg:col-span-4">
+        <a href="/" class="inline-flex items-center gap-2">
+          <img
+            src={SITE_CONFIG.logo}
+            alt={SITE_CONFIG.name}
+            class="h-8 w-auto dark:invert"
+          />
+
+          <span class="text-xl font-semibold tracking-tight">
+            {SITE_CONFIG.name}
+          </span>
+        </a>
+
+        <p class="mt-2 max-w-xs text-sm leading-6 text-muted-foreground">
+          {SITE_CONFIG.description}
+        </p>
+
+        <div class="mt-4 flex items-center gap-4">
+          <ThemeToggle />
+        </div>
+      </div>
+
+      <!-- Navigation Groups -->
+      <div class="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3 lg:col-span-6">
+        {FOOTER_NAV_LINKS.map((group) => (
+          <div>
+            <h3 class="mb-5 text-sm font-semibold">{group.title}</h3>
+
+            <ul class="space-y-2">
+              {group.links.map((link) => (
+                <li>
+                  <a
+                    href={link.href}
+                    class="text-sm text-muted-foreground transition-colors duration-200 hover:text-foreground"
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+
+      <!-- Social Media -->
+      <div class="lg:col-span-2">
+        <h3 class="mb-5 text-sm font-semibold">Síguenos</h3>
+
+        <ul class="space-y-2">
+          {SOCIAL_LINKS.map((social) => (
+            <li>
+              <a
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm text-muted-foreground transition-colors duration-200 hover:text-foreground"
+              >
+                {social.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="flex flex-col gap-4 border-t border-border py-6 sm:flex-row sm:items-center sm:justify-between">
+      <p class="text-xs text-muted-foreground">
+        © {new Date().getFullYear()} {SITE_CONFIG.name}. Todos los derechos
+        reservados.
+      </p>
+
+      <div class="flex flex-wrap gap-6">
+        <a
+          href="/privacy"
+          class="text-xs text-muted-foreground transition-colors hover:text-foreground"
+        >
+          Privacidad
+        </a>
+
+        <a
+          href="/terms"
+          class="text-xs text-muted-foreground transition-colors hover:text-foreground"
+        >
+          Términos
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
