@@ -1,0 +1,419 @@
+---
+const toggleSections = [
+  {
+    title: "Morning focus ritual",
+    summary: "Anchor your attention before anything else.",
+    content: [
+      "Open your doc before you open your inbox. Protect the first five minutes for intention setting.",
+      "Free-write everything in your head for three minutes. Highlight the sentence that has the most energy.",
+      "Set a single outcome for this session. When the timer ends, the outcome should be either done or clearly moved forward.",
+    ],
+  },
+  {
+    title: "Drafting in layers",
+    summary: "Treat each pass as a different job description.",
+    content: [
+      "Pass one: outline in short bullet blocks. Ignore tone, grammar, or flow.",
+      "Pass two: expand each bullet into a paragraph that answers “so what?” for the reader.",
+      "Pass three: polish transitions, add a visual, and cut at least 10% of the words.",
+    ],
+  },
+  {
+    title: "Publishing without panic",
+    summary: "Make the final review a celebration, not a scramble.",
+    content: [
+      "Read the draft out loud once. Mark sentences that trip you up-they are almost always too long.",
+      "Paste the introduction into a new page. If it still makes sense, you’re ready. If not, keep tightening.",
+      "Ship with a note to yourself about what felt easy. Capture it inside your writing playbook.",
+    ],
+  },
+];
+
+const miniGallery = [
+  {
+    src: "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80",
+    alt: "Wooden desk with open notebook and coffee",
+    caption: "A quiet desk lets the outline breathe.",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80",
+    alt: "Highlights in a notebook with pen",
+    caption: "Colour-code revisions by pass.",
+  },
+];
+
+const readingList = [
+  "On Writing Well - William Zinsser",
+  "The Art of Slow Productivity - Cal Newport",
+  "Working in Public - Nadia Eghbal",
+];
+
+const cadence = [
+  { label: "Monday", detail: "Research & interviews" },
+  { label: "Wednesday", detail: "Draft messy outline" },
+  { label: "Friday", detail: "Edit, ship, reflect" },
+];
+---
+
+<section class="w-full bg-muted/30 px-4 py-16 md:py-24">
+  <div class="blog-container mx-auto max-w-5xl overflow-hidden rounded-3xl border border-border/40 bg-background">
+    <!-- Cover -->
+    <div class="relative h-56 w-full overflow-hidden bg-gradient-to-br from-amber-100 via-white to-slate-100 md:h-64">
+      <img
+        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80"
+        alt="Writer desk with scattered notes"
+        class="h-full w-full object-cover cover-image"
+      />
+
+      <div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent"></div>
+
+      <div class="absolute bottom-6 left-6 flex items-center gap-3 rounded-full bg-background/80 px-4 py-2 text-sm font-medium text-muted-foreground backdrop-blur">
+        <svg
+          class="h-4 w-4 text-primary"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <path d="M12 7v14M3 18V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v13H5a2 2 0 0 0-2 2Z" />
+          <path d="M12 7H5a2 2 0 0 0-2 2M12 7h7" />
+        </svg>
+        Mindful Publishing Playbook
+      </div>
+    </div>
+
+    <div class="space-y-12 px-6 py-10 md:px-12 md:py-16">
+      <!-- Header -->
+      <header class="space-y-4">
+        <div class="flex flex-wrap items-center gap-3 text-sm text-muted-foreground">
+          <span class="inline-flex items-center gap-2 rounded-full bg-muted/40 px-3 py-1 font-medium">
+            <svg
+              class="h-4 w-4 text-primary"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M12 7v14M3 18V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v13H5a2 2 0 0 0-2 2Z" />
+            </svg>
+            Field Notes
+          </span>
+
+          <div class="flex items-center gap-2">
+            <svg
+              class="h-4 w-4 text-muted-foreground/70"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+            9 min read
+          </div>
+
+          <span>Updated November 2025</span>
+        </div>
+
+        <h1 class="text-3xl font-semibold tracking-tight text-foreground md:text-4xl lg:text-5xl">
+          Slow Publishing: A Notion Workflow for Thoughtful Blogs
+        </h1>
+
+        <p class="max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
+          Creative focus doesn’t arrive by accident-it is the product of small
+          rituals, generous constraints, and a system that remembers what works.
+          This Notion-style page captures the cadence our team uses to ship a
+          thoughtful story every Friday without burning out.
+        </p>
+      </header>
+
+      <!-- Main content -->
+      <div class="grid gap-12 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+        <article class="space-y-8 text-base leading-relaxed text-muted-foreground">
+          <p>
+            We treat every article as a field note: a snapshot of what we are
+            learning in public. The goal is not to chase virality but to
+            document a craft in motion. A good post leaves breadcrumbs for
+            future us and an invitation for readers to try the practice
+            themselves.
+          </p>
+
+          <p>
+            The workflow begins on Monday morning. Instead of running toward a
+            blank page, we pull from an idea backlog curated throughout the
+            week. Each card includes a “why now” note and a quick voice memo.
+            When a theme repeats three times, it earns a dedicated spot on the
+            publishing calendar.
+          </p>
+
+          <!-- Image card -->
+          <div class="flex flex-col gap-4 rounded-2xl border border-border/60 bg-muted/30 p-6 md:flex-row">
+            <div class="relative h-40 overflow-hidden rounded-xl bg-muted md:w-1/2">
+              <img
+                src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80"
+                alt="Sticky notes arranged on a wall"
+                class="h-full w-full object-cover"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="md:w-1/2">
+              <h3 class="mb-2 text-lg font-semibold text-foreground">
+                Idea backlog hygiene
+              </h3>
+              <p class="text-sm text-muted-foreground">
+                Tag backlog cards by energy level, not topic. High-energy cards
+                are ready to outline quickly, while low-energy cards need more
+                research or a better story.
+              </p>
+            </div>
+          </div>
+
+          <!-- Quote -->
+          <div class="space-y-4 rounded-2xl border-l-4 border-primary/60 bg-primary/5 p-6 text-muted-foreground">
+            <div class="flex items-start gap-3">
+              <svg
+                class="mt-1 h-6 w-6 shrink-0 text-primary"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path d="M7.17 6A5.17 5.17 0 0 0 2 11.17V18h8v-6H6.2a1.2 1.2 0 0 1-.2-.83A3.17 3.17 0 0 1 9.17 8H10V6H7.17Zm10 0A5.17 5.17 0 0 0 12 11.17V18h8v-6h-3.8a1.2 1.2 0 0 1-.2-.83A3.17 3.17 0 0 1 19.17 8H20V6h-2.83Z" />
+              </svg>
+
+              <div>
+                <p class="text-base font-medium text-foreground">
+                  Slow is smooth. Smooth becomes fast.
+                </p>
+                <p class="text-sm">
+                  We don’t remove friction; we design the right friction. If a
+                  draft feels rushed, it usually means we skipped the check-in
+                  block or jumped straight to editing.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Toggle sections -->
+          <div class="space-y-3">
+            {toggleSections.map((section, index) => (
+              <div class="overflow-hidden rounded-xl border border-border/50 bg-background">
+                <button
+                  type="button"
+                  class="toggle-trigger flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-muted/40"
+                  aria-expanded={index === 0 ? "true" : "false"}
+                >
+                  <div>
+                    <p class="text-sm font-medium text-foreground">
+                      {section.title}
+                    </p>
+                    <p class="text-sm text-muted-foreground">
+                      {section.summary}
+                    </p>
+                  </div>
+
+                  <svg
+                    class:list={[
+                      "toggle-icon h-5 w-5 shrink-0 text-muted-foreground",
+                      index === 0 && "rotate-180",
+                    ]}
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </button>
+
+                <div
+                  class="toggle-content grid transition-[grid-template-rows] duration-300 ease-in-out"
+                  data-open={index === 0 ? "true" : "false"}
+                >
+                  <div class="overflow-hidden">
+                    <ul class="list-disc space-y-2 px-4 pb-4 pl-10 text-sm text-muted-foreground">
+                      {section.content.map((item) => (
+                        <li>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </article>
+
+        <!-- Sidebar -->
+        <aside class="space-y-8">
+          <!-- Cadence -->
+          <div class="rounded-2xl border border-border/60 bg-muted/20 p-6">
+            <h3 class="mb-2 text-sm font-semibold uppercase tracking-wide text-muted-foreground/80">
+              Weekly cadence
+            </h3>
+
+            <ul class="space-y-2 text-sm text-muted-foreground">
+              {cadence.map((item) => (
+                <li class="flex items-start justify-between gap-4 rounded-lg bg-background/80 px-3 py-2">
+                  <span class="font-medium text-foreground">{item.label}</span>
+                  <span class="text-right text-muted-foreground/80">
+                    {item.detail}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <!-- Reading list -->
+          <div class="rounded-2xl border border-border/60 bg-background p-6">
+            <h3 class="mb-3 text-sm font-semibold uppercase tracking-wide text-muted-foreground/80">
+              Reading stack
+            </h3>
+
+            <ul class="space-y-2 text-sm text-muted-foreground">
+              {readingList.map((title) => (
+                <li class="flex items-center gap-2">
+                  <span class="inline-block h-2 w-2 shrink-0 rounded-full bg-primary"></span>
+                  {title}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <!-- Gallery -->
+          <div class="space-y-4">
+            {miniGallery.map((image) => (
+              <div class="overflow-hidden rounded-2xl border border-border/50 bg-background">
+                <div class="relative h-40 w-full">
+                  <img
+                    src={image.src}
+                    alt={image.alt}
+                    class="h-full w-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+
+                <p class="px-4 py-3 text-sm text-muted-foreground">
+                  {image.caption}
+                </p>
+              </div>
+            ))}
+          </div>
+        </aside>
+      </div>
+
+      <!-- Footer -->
+      <footer class="space-y-6 rounded-2xl border border-dashed border-border/60 bg-muted/20 p-6 text-sm text-muted-foreground">
+        <h3 class="text-base font-semibold text-foreground">
+          Friday reflection prompts
+        </h3>
+
+        <ul class="space-y-2">
+          <li>
+            • What sentence did readers highlight the most? Add it to your
+            intuition library.
+          </li>
+          <li>
+            • What part of the workflow felt spacious? Capture the moment inside
+            your rituals toggle.
+          </li>
+          <li>• What will future you thank you for writing down today?</li>
+        </ul>
+
+        <p>
+          Iterate on the process, not just the prose. The page you are reading
+          is a living document-duplicate it, remix the blocks, and keep the
+          parts that help you publish with calm confidence.
+        </p>
+      </footer>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Initial animation */
+  .blog-container {
+    animation: fade-up 0.7s cubic-bezier(0.23, 1, 0.32, 1) both;
+  }
+
+  .cover-image {
+    animation: cover-enter 0.9s 0.1s cubic-bezier(0.23, 1, 0.32, 1) both;
+  }
+
+  /* Accordion */
+  .toggle-content {
+    grid-template-rows: 0fr;
+  }
+
+  .toggle-content[data-open="true"] {
+    grid-template-rows: 1fr;
+  }
+
+  .toggle-icon {
+    transition: transform 0.2s ease;
+  }
+
+  .toggle-trigger[aria-expanded="true"] .toggle-icon {
+    transform: rotate(180deg);
+  }
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes cover-enter {
+    from {
+      opacity: 0;
+      transform: scale(1.08);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .blog-container,
+    .cover-image {
+      animation: none;
+    }
+
+    .toggle-content,
+    .toggle-icon {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  const triggers =
+    document.querySelectorAll<HTMLButtonElement>(".toggle-trigger");
+
+  triggers.forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const isExpanded = trigger.getAttribute("aria-expanded") === "true";
+
+      // Close all sections
+      triggers.forEach((item) => {
+        item.setAttribute("aria-expanded", "false");
+
+        const content = item.nextElementSibling as HTMLElement;
+        content.dataset.open = "false";
+      });
+
+      // Open selected section
+      if (!isExpanded) {
+        trigger.setAttribute("aria-expanded", "true");
+
+        const content = trigger.nextElementSibling as HTMLElement;
+        content.dataset.open = "true";
+      }
+    });
+  });
+</script>

@@ -1,0 +1,95 @@
+---
+const faq = [
+  {
+    question: "What services do you offer?",
+    answer:
+      "We create digital experiences through web development, UI/UX design, branding, and tailored digital solutions that help businesses grow.",
+  },
+  {
+    question: "How does the project process work?",
+    answer:
+      "Every project starts with a discovery phase to understand your goals. From there, we move through planning, design, development, and final delivery.",
+  },
+  {
+    question: "How long does a project take?",
+    answer:
+      "Project timelines depend on complexity and scope. A typical website takes between 2 and 6 weeks, while larger digital products may require more time.",
+  },
+  {
+    question: "Can I request changes during development?",
+    answer:
+      "Absolutely. We maintain open communication throughout the process and include review stages to ensure the final result meets your expectations.",
+  },
+  {
+    question: "Do you provide ongoing support?",
+    answer:
+      "Yes. We offer maintenance, updates, technical support, and continuous improvements to keep your digital products running smoothly.",
+  },
+];
+---
+
+<section class="relative my-32 overflow-hidden px-5 py-20 sm:px-8">
+  <!-- Decorative side lines -->
+  <div class="pointer-events-none absolute inset-0 mx-auto hidden max-w-7xl sm:block">
+    <div class="absolute inset-y-0 left-0 w-px bg-linear-to-b from-transparent via-border to-transparent"></div>
+    <div class="absolute inset-y-0 right-0 w-px bg-linear-to-b from-transparent via-border to-transparent"></div>
+  </div>
+
+  <div class="container-layout relative mx-auto max-w-6xl">
+    <div class="grid grid-cols-1 gap-12 md:grid-cols-[1.1fr_1fr] md:gap-10 lg:grid-cols-2 lg:gap-20">
+      <!-- Left side -->
+      <div class="hidden flex-col justify-between md:flex lg:sticky lg:top-32 lg:h-fit">
+        <h2 class="max-w-md text-3xl leading-[1.15] tracking-tight text-muted-foreground md:text-4xl lg:text-5xl">
+          "Your questions matter. We're here to provide the clarity and answers
+          you need every step of the way."
+        </h2>
+      </div>
+
+      <!-- Right side -->
+      <div>
+        <div class="mb-8">
+          <h2 class="max-w-lg text-3xl tracking-tight text-foreground sm:text-4xl">
+            Frequently Asked Questions
+          </h2>
+        </div>
+
+        <div class="space-y-3">
+          {faq.map((question) => (
+            <details class="group rounded-3xl border border-border bg-muted/40 transition-colors duration-200 open:bg-muted/70">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-5 p-5 sm:p-6 [&::-webkit-details-marker]:hidden">
+                <h4 class="text-base font-medium leading-6 text-foreground sm:text-lg">
+                  {question.question}
+                </h4>
+
+                <span class="flex size-6 shrink-0 items-center justify-center rounded-md border border-border bg-background text-foreground transition-transform duration-300 group-open:rotate-45">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 5v14" />
+                    <path d="M5 12h14" />
+                  </svg>
+                </span>
+              </summary>
+
+              <div class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-in-out group-open:grid-rows-[1fr]">
+                <div class="overflow-hidden">
+                  <p class="px-5 pb-6 text-sm leading-7 text-muted-foreground sm:px-6 sm:pb-7">
+                    {question.answer}
+                  </p>
+                </div>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
