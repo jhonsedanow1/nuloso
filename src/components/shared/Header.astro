@@ -20,7 +20,7 @@ import Button from "../ui/astro/Button.astro";
         <div class="group relative flex h-full items-center">
           <a
             href={link.href}
-            class="inline-flex items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
+            class="inline-flex items-center gap-1.5 text-xs text-muted-foreground transition-colors hover:text-foreground"
           >
             {link.label}
 
@@ -48,7 +48,7 @@ import Button from "../ui/astro/Button.astro";
               {link.children.map((child) => (
                 <a
                   href={child.href}
-                  class="block rounded-md px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+                  class="block rounded-md px-3 py-2.5 text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
                 >
                   {child.label}
                 </a>
@@ -61,7 +61,7 @@ import Button from "../ui/astro/Button.astro";
 
     <!-- Desktop Actions -->
     <div class="hidden items-center gap-3 md:flex">
-      <Button href="/contact" variant="default" size="default">
+      <Button href="/contact" variant="default" size="default" class="text-xs">
         Empezar
       </Button>
     </div>
