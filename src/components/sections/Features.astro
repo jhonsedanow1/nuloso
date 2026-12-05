@@ -62,11 +62,11 @@ const features = [
 
               <!-- Text -->
               <div class="flex flex-col gap-1.5">
-                <h3 class="text-base font-semibold tracking-tight text-foreground">
+                <h3 class="text-sm font-semibold tracking-tight text-foreground">
                   {feature.title}
                 </h3>
 
-                <p class="max-w-sm text-sm leading-relaxed text-muted-foreground">
+                <p class="max-w-sm text-xs text-muted-foreground/80 lg:max-w-[16rem]">
                   {feature.description}
                 </p>
               </div>
@@ -77,14 +77,40 @@ const features = [
 
       <!-- Right column -->
       <div class="flex flex-col gap-8 lg:pt-1">
-        <p class="max-w-lg text-sm leading-7 text-muted-foreground sm:text-base">
+        <p class="max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-sm">
           We combine experience, personalized attention and international
           connections to help you take the next step toward your future.
         </p>
 
-        <!-- Illustration container -->
-        <div class="flex min-h-75 flex-1 items-center justify-center p-6 sm:min-h-95 sm:p-10">
-          <img src="/icons/globe-03.svg" alt="Arrow" height="75%" width="75%" />
+        <!-- Illustration Card -->
+        <div class="flex flex-1 flex-col overflow-hidden border border-neutral-200 dark:border-neutral-800">
+          <!-- Main illustration -->
+          <div class="flex min-h-75 items-center justify-center p-6">
+            <img
+              src="/icons/globe-07.svg"
+              alt="Global opportunities"
+              class="h-auto w-3/4 max-w-80"
+            />
+          </div>
+
+          <!-- Bottom information boxes -->
+          <div class="grid grid-cols-1 border-t border-neutral-200 sm:grid-cols-2 dark:border-neutral-800">
+            <!-- Box 1 -->
+            <div class="p-5">
+              <p class="mt-1 text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
+                Explore international experiences and discover new
+                opportunities.
+              </p>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="border-t border-neutral-200 p-5 sm:border-l sm:border-t-0 dark:border-neutral-800">
+              <p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
+                Develop your skills, gain confidence and create lasting
+                connections.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
