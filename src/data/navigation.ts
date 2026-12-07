@@ -1,51 +1,51 @@
 export const HEADER_NAV_LINKS = [
   {
-    label: "Inicio",
+    label: "Home",
     href: "/",
   },
   {
-    label: "Productos",
+    label: "Products",
     href: "/products",
     children: [
-      { label: "Todos los productos", href: "/products" },
-      { label: "Categorías", href: "/products/categories" },
-      { label: "Novedades", href: "/products/new" },
+      { label: "All Products", href: "/products" },
+      { label: "Categories", href: "/products/categories" },
+      { label: "What's New", href: "/products/new" },
     ],
   },
   {
-    label: "Recursos",
+    label: "Resources",
     href: "/resources",
     children: [
-      { label: "Documentación", href: "/docs" },
+      { label: "Documentation", href: "/docs" },
       { label: "Blog", href: "/blog" },
     ],
   },
-  { label: "Precios", href: "/pricing" },
-  { label: "Contacto", href: "/contact" },
+  { label: "Pricing", href: "/pricing" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export const FOOTER_NAV_LINKS = [
   {
-    title: "Productos",
+    title: "Products",
     links: [
-      { label: "Todos los productos", href: "/products" },
-      { label: "Categorías", href: "/products/categories" },
-      { label: "Novedades", href: "/products/new" },
+      { label: "All Products", href: "/products" },
+      { label: "Categories", href: "/products/categories" },
+      { label: "What's New", href: "/products/new" },
     ],
   },
   {
-    title: "Recursos",
+    title: "Resources",
     links: [
-      { label: "Documentación", href: "/docs" },
+      { label: "Documentation", href: "/docs" },
       { label: "Blog", href: "/blog" },
     ],
   },
   {
-    title: "Empresa",
+    title: "Company",
     links: [
-      { label: "Inicio", href: "/" },
-      { label: "Precios", href: "/pricing" },
-      { label: "Contacto", href: "/contact" },
+      { label: "Home", href: "/" },
+      { label: "Pricing", href: "/pricing" },
+      { label: "Contact", href: "/contact" },
     ],
   },
 ];
@@ -53,28 +53,28 @@ export const FOOTER_NAV_LINKS = [
 export const SITE_CONFIG = {
   name: "Nuloso",
   logo: "/favicon.svg",
-  description: "Soluciones digitales para tu negocio.",
+  description: "Digital solutions for your business.",
 };
 
 export const SOCIAL_LINKS = [
   {
     label: "Instagram",
-    href: "https://instagram.com/tu-usuario",
+    href: "https://instagram.com/your-username",
     icon: "instagram",
   },
   {
     label: "Facebook",
-    href: "https://facebook.com/tu-usuario",
+    href: "https://facebook.com/your-username",
     icon: "facebook",
   },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com/company/tu-empresa",
+    href: "https://linkedin.com/company/your-company",
     icon: "linkedin",
   },
   {
     label: "GitHub",
-    href: "https://github.com/tu-usuario",
+    href: "https://github.com/your-username",
     icon: "github",
   },
 ];

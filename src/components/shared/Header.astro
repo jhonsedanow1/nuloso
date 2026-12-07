@@ -62,7 +62,7 @@ import Button from "../ui/astro/Button.astro";
     <!-- Desktop Actions -->
     <div class="hidden items-center gap-3 md:flex">
       <Button href="/contact" variant="default" size="default" class="text-xs">
-        Empezar
+        Start a project
       </Button>
     </div>
 
@@ -120,7 +120,7 @@ import Button from "../ui/astro/Button.astro";
             <>
               <button
                 type="button"
-                class="mobile-submenu-toggle flex w-full items-center justify-between rounded-md px-3 py-2.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+                class="mobile-submenu-toggle flex w-full items-center justify-between rounded-md px-3 py-2.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
                 aria-expanded="false"
                 aria-controls={`mobile-submenu-${index}`}
               >
@@ -149,7 +149,7 @@ import Button from "../ui/astro/Button.astro";
                 {link.children.map((child) => (
                   <a
                     href={child.href}
-                    class="block rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+                    class="block rounded-md px-3 py-2 text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
                   >
                     {child.label}
                   </a>
@@ -159,7 +159,7 @@ import Button from "../ui/astro/Button.astro";
           ) : (
             <a
               href={link.href}
-              class="block rounded-md px-3 py-2.5 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+              class="block rounded-md px-3 py-2.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
             >
               {link.label}
             </a>
@@ -169,9 +169,9 @@ import Button from "../ui/astro/Button.astro";
 
       <a
         href="/contact"
-        class="mt-2 inline-flex justify-center rounded-md bg-primary px-4 py-2.5 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+        class="mt-2 inline-flex justify-center rounded-md bg-primary px-4 py-2.5 text-xs font-medium text-primary-foreground transition-opacity hover:opacity-90"
       >
-        Empezar ahora
+        Start a project
       </a>
     </nav>
   </div>
