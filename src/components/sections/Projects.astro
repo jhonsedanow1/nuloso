@@ -1,48 +1,5 @@
 ---
-const featuredItems = [
-  {
-    title: "Geometry",
-    description:
-      "Discover how thoughtful design decisions can transform the way people interact with your products.",
-    image:
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900&q=85",
-  },
-  {
-    title: "Weight",
-    description:
-      "Explore practical approaches to building flexible and scalable digital solutions.",
-    image:
-      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=900&q=85",
-  },
-  {
-    title: "Negative",
-    description:
-      "Learn about the ideas and technologies shaping the next generation of digital products.",
-    image:
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=85",
-  },
-];
-
-const resources = [
-  {
-    title: "The principles of modern web design",
-    category: "Design",
-    image:
-      "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=200&q=80",
-  },
-  {
-    title: "A practical guide to product development",
-    category: "Development",
-    image:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=200&q=80",
-  },
-  {
-    title: "Creating meaningful brand experiences",
-    category: "Branding",
-    image:
-      "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=200&q=80",
-  },
-];
+import { approaches, resources } from "@/data/projects";
 ---
 
 <section class="relative overflow-hidden px-5 py-24 sm:px-8 lg:py-32">
@@ -56,18 +13,18 @@ const resources = [
     <!-- Header -->
     <div class="mx-auto mb-20 max-w-xl text-center">
       <h2 class="mt-4 text-3xl tracking-tight text-foreground sm:text-4xl">
-        Projects
+        What makes technology better
       </h2>
 
       <p class="mx-auto mt-5 max-w-md text-sm leading-relaxed text-muted-foreground sm:text-sm">
-        Discover insights, strategies and resources designed to help you build
-        better digital experiences.
+        We believe technology should make everyday life easier. Discover the
+        principles behind our simple and practical approach.
       </p>
     </div>
 
     <!-- Featured cards -->
     <div class="grid grid-cols-1 overflow-hidden border border-border sm:grid-cols-2 lg:grid-cols-3">
-      {featuredItems.map((item, index) => (
+      {approaches.map((item, index) => (
         <article
           class:list={[
             "group min-w-0 p-10 sm:p-8 lg:p-10",
@@ -101,14 +58,14 @@ const resources = [
       <!-- Header -->
       <div class="mb-16 flex items-center justify-between gap-4">
         <h3 class="text-xl font-semibold tracking-tight text-foreground">
-          Latest resources
+          Helpful insights
         </h3>
 
         <a
           href="/resources"
           class="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-foreground transition-colors hover:text-muted-foreground"
         >
-          View all
+          Explore all
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="15"

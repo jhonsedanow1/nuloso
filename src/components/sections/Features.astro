@@ -1,27 +1,5 @@
 ---
-const features = [
-  {
-    number: "01",
-    title: "Personalized Guidance",
-    description:
-      "Receive expert guidance throughout every stage of your journey.",
-    icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-monitor-smartphone preview-icon"><path d="M10 14v4"/><path d="M18 5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7"/><path d="M7 18h4"/><rect x="15" y="9" width="7" height="12" rx="2"/></svg>`,
-  },
-  {
-    number: "02",
-    title: "Global Opportunities",
-    description:
-      "Connect with international opportunities and discover new experiences.",
-    icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-earth preview-icon"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54"/><path d="M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17"/><path d="M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05"/><circle cx="12" cy="12" r="10"/></svg>`,
-  },
-  {
-    number: "03",
-    title: "Continuous Support",
-    description:
-      "We stay by your side, providing support whenever you need it.",
-    icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-headset preview-icon"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg>`,
-  },
-];
+import { features } from "@/data/features";
 ---
 
 <section class="relative px-5 py-20 sm:px-8 lg:py-24 bg-zinc-50 dark:bg-zinc-950">
@@ -36,8 +14,8 @@ const features = [
       <!-- Left column -->
       <div class="flex flex-col">
         <h2 class="mb-16 max-w-lg text-3xl tracking-tight text-foreground sm:text-4xl">
-          Everything you need to make your journey
-          <span class="text-muted-foreground"> extraordinary.</span>
+          Technology that makes
+          <span class="text-muted-foreground"> life easier.</span>
         </h2>
 
         <!-- Features -->
@@ -68,8 +46,9 @@ const features = [
       <!-- Right column -->
       <div class="flex flex-col gap-8 lg:pt-1">
         <p class="max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-sm">
-          We combine experience, personalized attention and international
-          connections to help you take the next step toward your future.
+          We believe technology should adapt to people, not the other way
+          around. That's why we create simple, practical solutions that help you
+          get things done without unnecessary complexity.
         </p>
 
         <!-- Illustration Card -->
@@ -88,16 +67,16 @@ const features = [
             <!-- Box 1 -->
             <div class="p-5">
               <p class="mt-1 text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
-                Explore international experiences and discover new
-                opportunities.
+                No complicated tools or technical knowledge required. Just
+                straightforward solutions that work.
               </p>
             </div>
 
             <!-- Box 2 -->
             <div class="border-t border-neutral-200 p-5 sm:border-l sm:border-t-0 dark:border-neutral-800">
               <p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
-                Develop your skills, gain confidence and create lasting
-                connections.
+                Spend less time figuring things out and more time focusing on
+                what really matters.
               </p>
             </div>
           </div>

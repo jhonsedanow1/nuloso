@@ -4,48 +4,59 @@ export const HEADER_NAV_LINKS = [
     href: "/",
   },
   {
-    label: "Products",
-    href: "/products",
+    label: "Solutions",
+    href: "/solutions",
     children: [
-      { label: "All Products", href: "/products" },
-      { label: "Categories", href: "/products/categories" },
-      { label: "What's New", href: "/products/new" },
+      { label: "All Solutions", href: "/solutions" },
+      { label: "For Businesses", href: "/solutions/business" },
+      { label: "For Individuals", href: "/solutions/individuals" },
+    ],
+  },
+  {
+    label: "Why Nuloso",
+    href: "/why-nuloso",
+    children: [
+      { label: "Our Approach", href: "/why-nuloso#approach" },
+      { label: "How It Works", href: "/why-nuloso#how-it-works" },
+      { label: "Our Values", href: "/why-nuloso#values" },
     ],
   },
   {
     label: "Resources",
     href: "/resources",
     children: [
-      { label: "Documentation", href: "/docs" },
-      { label: "Blog", href: "/blog" },
+      { label: "Help Center", href: "/help" },
+      { label: "FAQs", href: "/faq" },
     ],
   },
-  { label: "Pricing", href: "/pricing" },
   { label: "Contact", href: "/contact" },
 ];
 
 export const FOOTER_NAV_LINKS = [
   {
-    title: "Products",
+    title: "Solutions",
     links: [
-      { label: "All Products", href: "/products" },
-      { label: "Categories", href: "/products/categories" },
-      { label: "What's New", href: "/products/new" },
+      { label: "All Solutions", href: "/solutions" },
+      { label: "For Businesses", href: "/solutions/business" },
+      { label: "For Individuals", href: "/solutions/individuals" },
     ],
   },
   {
-    title: "Resources",
+    title: "Explore",
     links: [
-      { label: "Documentation", href: "/docs" },
-      { label: "Blog", href: "/blog" },
+      { label: "Our Approach", href: "/why-nuloso#approach" },
+      { label: "How It Works", href: "/why-nuloso#how-it-works" },
+      { label: "FAQs", href: "/faq" },
+      { label: "Help Center", href: "/help" },
     ],
   },
   {
     title: "Company",
     links: [
-      { label: "Home", href: "/" },
-      { label: "Pricing", href: "/pricing" },
+      { label: "About Us", href: "/about" },
       { label: "Contact", href: "/contact" },
+      { label: "Privacy Policy", href: "/privacy" },
+      { label: "Terms of Service", href: "/terms" },
     ],
   },
 ];
@@ -53,7 +64,8 @@ export const FOOTER_NAV_LINKS = [
 export const SITE_CONFIG = {
   name: "Nuloso",
   logo: "/favicon.svg",
-  description: "Digital solutions for your business.",
+  description:
+    "Simple technology, practical solutions. We make technology work for you, without the complexity.",
 };
 
 export const SOCIAL_LINKS = [
@@ -71,10 +83,5 @@ export const SOCIAL_LINKS = [
     label: "LinkedIn",
     href: "https://linkedin.com/company/your-company",
     icon: "linkedin",
-  },
-  {
-    label: "GitHub",
-    href: "https://github.com/your-username",
-    icon: "github",
   },
 ];
